@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-21T23:31:44.483665+00:00",
+  "last_updated_utc": "2026-12-22T21:52:52.957483+00:00",
   "cpf_contribution": {
     "effective_from": "2026-01",
     "bands": [
@@ -174,140 +174,8 @@
   },
   "ow_ceiling": 8000.0,
   "ow_ceiling_source": "2026-01",
-  "bsd_rates": [
-    {
-      "_id": 54,
-      "from": "2023-04-27",
-      "stamp_duty_type": "Additional Buyer's Stamp Duty",
-      "document_type": "Sale & Purchase or Gift of Residential Immovable Property or in the case of mixed purposes, the part for residential purposes",
-      "transaction_type": "Entities buying any residential property",
-      "duty_levied_on": "Purchase price or market value, whichever is higher",
-      "duty_amount": "na",
-      "duty_rate": "65"
-    },
-    {
-      "_id": 55,
-      "from": "2023-04-27",
-      "stamp_duty_type": "Additional Buyer's Stamp Duty",
-      "document_type": "Sale & Purchase or Gift of Residential Immovable Property or in the case of mixed purposes, the part for residential purposes",
-      "transaction_type": "Foreigners buying any residential property",
-      "duty_levied_on": "Purchase price or market value, whichever is higher",
-      "duty_amount": "na",
-      "duty_rate": "60"
-    },
-    {
-      "_id": 56,
-      "from": "2023-04-27",
-      "stamp_duty_type": "Additional Buyer's Stamp Duty",
-      "document_type": "Sale & Purchase or Gift of Residential Immovable Property or in the case of mixed purposes, the part for residential purposes",
-      "transaction_type": "Singapore Permanent Residents buying their first residential property",
-      "duty_levied_on": "Purchase price or market value, whichever is higher",
-      "duty_amount": "na",
-      "duty_rate": "5"
-    },
-    {
-      "_id": 57,
-      "from": "2023-04-27",
-      "stamp_duty_type": "Additional Buyer's Stamp Duty",
-      "document_type": "Sale & Purchase or Gift of Residential Immovable Property or in the case of mixed purposes, the part for residential purposes",
-      "transaction_type": "Singapore Permanent Residents buying their second residential property",
-      "duty_levied_on": "Purchase price or market value, whichever is higher",
-      "duty_amount": "na",
-      "duty_rate": "30"
-    },
-    {
-      "_id": 58,
-      "from": "2023-04-27",
-      "stamp_duty_type": "Additional Buyer's Stamp Duty",
-      "document_type": "Sale & Purchase or Gift of Residential Immovable Property or in the case of mixed purposes, the part for residential purposes",
-      "transaction_type": "Singapore Permanent Residents buying their third and subsequent residential property",
-      "duty_levied_on": "Purchase price or market value, whichever is higher",
-      "duty_amount": "na",
-      "duty_rate": "35"
-    },
-    {
-      "_id": 59,
-      "from": "2023-04-27",
-      "stamp_duty_type": "Additional Buyer's Stamp Duty",
-      "document_type": "Sale & Purchase or Gift of Residential Immovable Property or in the case of mixed purposes, the part for residential purposes",
-      "transaction_type": "Singapore Citizens buying their second residential property",
-      "duty_levied_on": "Purchase price or market value, whichever is higher",
-      "duty_amount": "na",
-      "duty_rate": "20"
-    },
-    {
-      "_id": 60,
-      "from": "2023-04-27",
-      "stamp_duty_type": "Additional Buyer's Stamp Duty",
-      "document_type": "Sale & Purchase or Gift of Residential Immovable Property or in the case of mixed purposes, the part for residential purposes",
-      "transaction_type": "Singapore Citizens buying their third and subsequent residential property",
-      "duty_levied_on": "Purchase price or market value, whichever is higher",
-      "duty_amount": "na",
-      "duty_rate": "30"
-    },
-    {
-      "_id": 61,
-      "from": "2023-04-27",
-      "stamp_duty_type": "Additional Buyer's Stamp Duty",
-      "document_type": "Sale & Purchase or Gift of Residential Immovable Property or in the case of mixed purposes, the part for residential purposes",
-      "transaction_type": "Housing Developers buying any residential property",
-      "duty_levied_on": "Purchase price or market value, whichever is higher",
-      "duty_amount": "na",
-      "duty_rate": "35 + additional 5 (non-remittable)"
-    },
-    {
-      "_id": 63,
-      "from": "2023-04-27",
-      "stamp_duty_type": "Additional Buyer's Stamp Duty",
-      "document_type": "Sale & Purchase or Gift of Residential Immovable Property or in the case of mixed purposes, the part for residential purposes",
-      "transaction_type": "Trustee buying any residential property",
-      "duty_levied_on": "Purchase price or market value, whichever is higher",
-      "duty_amount": "na",
-      "duty_rate": "65"
-    }
-  ],
-  "ssd_rates": [
-    {
-      "_id": 20,
-      "from": "2025-07-04",
-      "stamp_duty_type": "Residential Seller's Stamp Duty",
-      "document_type": "Sale & Purchase or Gift of Residential Immovable Property or in the case of mixed purposes, the part for residential purposes",
-      "holding_period": "Within 1 year",
-      "duty_levied_on": "Purchase price or market value, whichever is higher",
-      "duty_amount": "na",
-      "duty_rate": "16"
-    },
-    {
-      "_id": 21,
-      "from": "2025-07-04",
-      "stamp_duty_type": "Residential Seller's Stamp Duty",
-      "document_type": "Sale & Purchase or Gift of Residential Immovable Property or in the case of mixed purposes, the part for residential purposes",
-      "holding_period": "Exceeding 1 year but not exceeding 2 years",
-      "duty_levied_on": "Purchase price or market value, whichever is higher",
-      "duty_amount": "na",
-      "duty_rate": "12"
-    },
-    {
-      "_id": 22,
-      "from": "2025-07-04",
-      "stamp_duty_type": "Residential Seller's Stamp Duty",
-      "document_type": "Sale & Purchase or Gift of Residential Immovable Property or in the case of mixed purposes, the part for residential purposes",
-      "holding_period": "Exceeding 2 years but not exceeding 3 years",
-      "duty_levied_on": "Purchase price or market value, whichever is higher",
-      "duty_amount": "na",
-      "duty_rate": "8"
-    },
-    {
-      "_id": 23,
-      "from": "2025-07-04",
-      "stamp_duty_type": "Residential Seller's Stamp Duty",
-      "document_type": "Sale & Purchase or Gift of Residential Immovable Property or in the case of mixed purposes, the part for residential purposes",
-      "holding_period": "Exceeding 3 years but not exceeding 4 years",
-      "duty_levied_on": "Purchase price or market value, whichever is higher",
-      "duty_amount": "na",
-      "duty_rate": "4"
-    }
-  ],
+  "bsd_rates": [],
+  "ssd_rates": [],
   "absd_rates": {
     "effective_from": "2023-04-27",
     "citizen": {
@@ -346,11 +214,11 @@
   "gst": 0.09,
   "hdb_loan": 0.026,
   "sora_market": {
-    "date": "2026-12-18",
-    "sora": 0.01661,
-    "comp_sora_1m": 0.015968,
-    "comp_sora_3m": 0.014934,
-    "comp_sora_6m": 0.013567,
+    "date": "2026-12-21",
+    "sora": 0.016707,
+    "comp_sora_1m": 0.016036,
+    "comp_sora_3m": 0.014982,
+    "comp_sora_6m": 0.013602,
     "sf_deposit_rate": null,
     "sf_borrowing_rate": null
   }
