@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-27T21:22:28.272593+00:00",
+  "last_updated_utc": "2026-12-29T00:58:06.835737+00:00",
   "cpf_contribution": {
     "effective_from": "2026-01",
     "bands": [
@@ -214,11 +214,11 @@
   "gst": 0.09,
   "hdb_loan": 0.026,
   "sora_market": {
-    "date": "2026-12-23",
-    "sora": 0.017994,
-    "comp_sora_1m": 0.016159,
-    "comp_sora_3m": 0.015105,
-    "comp_sora_6m": 0.013673,
+    "date": "2026-12-24",
+    "sora": 0.022954,
+    "comp_sora_1m": 0.017178,
+    "comp_sora_3m": 0.015462,
+    "comp_sora_6m": 0.013897,
     "sf_deposit_rate": null,
     "sf_borrowing_rate": null
   }
